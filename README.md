@@ -10,7 +10,6 @@ Teams upload their files, organize them into workspaces, and ask questions about
 
 - Project title: Ada
 - Team members: Ann Ubaka, Brittany Lee, Eltonia Leonard
-- Repository: [DigitalAssistantAda/DigitalAssistant_Lee_Leonard_Ubaka](https://github.com/DigitalAssistantAda/DigitalAssistant_Lee_Leonard_Ubaka)
 - Deployed system: local Docker deployment is documented below; no public deployment link is included in this repository
 
 ## System Description
